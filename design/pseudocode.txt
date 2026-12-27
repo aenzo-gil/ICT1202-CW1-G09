@@ -1,0 +1,88 @@
+
+START
+
+    DECLARE customer_category, units_used
+    DECLARE rate, fixed_charge
+    DECLARE energy_charge, total_bill
+    DECLARE category_name
+
+    CONSTANT DOMESTIC_RATE = 750
+    CONSTANT DOMESTIC_FIXED = 3000
+
+    CONSTANT COMMERCIAL_RATE = 650
+    CONSTANT COMMERCIAL_FIXED = 10000
+
+    CONSTANT INDUSTRIAL_RATE = 400
+    CONSTANT INDUSTRIAL_FIXED = 50000
+
+    OUTPUT "ELECTRICITY BILL CALCULATOR"
+    OUTPUT "Client: Landlord billing tenants"
+    OUTPUT "Group 9 - Case 14, Version B"
+
+    OUTPUT "Enter customer category:"
+    OUTPUT "1. Domestic"
+    OUTPUT "2. Commercial"
+    OUTPUT "3. Industrial"
+
+    INPUT customer_category
+
+    IF customer_category is not a whole number THEN
+        OUTPUT "Rejected: Customer category must be 1, 2 or 3."
+        OUTPUT "No bill is printed."
+
+    ELSE IF customer_category < 1 OR customer_category > 3 THEN
+        OUTPUT "Rejected: Customer category must be 1, 2 or 3."
+        OUTPUT "No bill is printed."
+
+    ELSE
+
+        IF customer_category = 1 THEN
+            category_name = "Domestic"
+            rate = DOMESTIC_RATE
+            fixed_charge = DOMESTIC_FIXED
+
+        ELSE IF customer_category = 2 THEN
+            category_name = "Commercial"
+            rate = COMMERCIAL_RATE
+            fixed_charge = COMMERCIAL_FIXED
+
+        ELSE
+            category_name = "Industrial"
+            rate = INDUSTRIAL_RATE
+            fixed_charge = INDUSTRIAL_FIXED
+        END IF
+
+        OUTPUT "Enter units used (0 to 20,000 kWh):"
+        INPUT units_used
+
+        IF units_used is not a whole number THEN
+            OUTPUT "Rejected: Units must be a whole number from 0 to 20,000."
+            OUTPUT "No bill is printed."
+
+        ELSE IF units_used < 0 OR units_used > 20000 THEN
+            OUTPUT "Rejected: Units must be from 0 to 20,000."
+            OUTPUT "No bill is printed."
+
+        ELSE
+
+            energy_charge = units_used * rate
+
+            total_bill = energy_charge + fixed_charge
+
+            OUTPUT "ELECTRICITY BILL SLIP"
+            OUTPUT "Customer category: ", category_name
+            OUTPUT "Units used: ", units_used
+            OUTPUT "Rate per unit: UGX ", rate
+            OUTPUT "Energy charge: UGX ", energy_charge
+            OUTPUT "Fixed monthly charge: UGX ", fixed_charge
+            OUTPUT "Total bill: UGX ", total_bill
+
+            IF units_used = 0 THEN
+                OUTPUT "The fixed monthly charge applies even when no units are used."
+            END IF
+
+        END IF
+
+    END IF
+
+END
