@@ -1,1 +1,16 @@
-
+ICT1202 Coursework 1 | Group 9 | Test Row 8
+$ ./billing
+========================================
+POWER, WATER AND SOLAR BILLS
+======================================
+Client:
+Landlord
+Group: 9
+Case: 14, Version B
+Enter customer category:
+1. Domestic
+2. Commercial
+3. Industrial
+Your choice: 4
+Rejected: Customer category must be 1, 2 or 3. No slip is printed.
+Process exit code: 1
