@@ -1,1 +1,40 @@
-
+ICT1202 Coursework 1 | Group 9 | Test Row 1
+$ ./billing
+========================================
+POWER, WATER AND SOLAR BILLS
+======================================
+Client:
+Landlord
+Group: 9
+Case: 14, Version B
+Enter customer category:
+1. Domestic
+2. Commercial
+3. Industrial
+Your choice: 1
+Enter units used (kWh):
+100
+=====
+MONTHLY BILL
+=====
+Client:
+Group: 9
+Landlord
+Customer category
+Units used
+Rate per unit
+Domestic
+100 kWh
+UGX 750
+--
+Energy charge
+Fixed monthly
+TOTAL BILL
+fee
+UGX 75, 000
+UGX 3,000
+UGX 78, 000
+=========
+Thank you for using our billing service.
+==================================
+Process exit code: 0
