@@ -1,0 +1,50 @@
+ICT1202 COURSEWORK ONE – INDIVIDUAL CONTRIBUTION
+
+Student GitHub Username: aenzo-gil
+Group: 9
+Cohort: Day Cohort
+Case: 14 – Power, Water and Solar Bills
+Version: B
+Assigned Role: Flowchart Designer A – Main Flowchart
+
+1. WORK COMPLETED
+
+I was assigned the responsibility of designing the main flowchart for our Group 9 coursework.
+
+My contribution included:
+
+* Studying the coursework requirements and understanding the billing problem.
+* Identifying the main stages of the program, from START to END.
+* Arranging the program steps in the correct logical order.
+* Showing where the program receives the customer category and units used.
+* Showing the decision points that guide the program through the billing process.
+* Showing how the program proceeds to the calculations and displays the final bill.
+* Making sure the main flowchart follows the program requirements and is easy to understand.
+* Coordinating the main flow with the validation and category-switch subflow assigned to the other flowchart designer.
+
+2. MAIN DELIVERABLE
+
+My main deliverable was the main program flowchart for ICT1202 Coursework One, Group 9.
+
+File: design/flowchart.pdf
+
+3. SKILLS AND KNOWLEDGE GAINED
+
+Through this task, I improved my understanding of:
+
+* Flowchart symbols and their uses.
+* Program sequence and decision-making.
+* Representing input, processing and output in a flowchart.
+* Planning a C program before implementation.
+
+4. MAIN COMMIT
+
+Commit ID: [INSERT YOUR ACTUAL COMMIT ID HERE]
+
+5. PERSONAL REFLECTION
+
+I learned how to represent a programming problem using a flowchart before writing the actual C program. I also understood the importance of making the flowchart agree with the pseudocode and the final program.
+
+Student: aenzo-gil
+Role: Flowchart Designer A
+Group: 9
