@@ -39,7 +39,7 @@ Through this task, I improved my understanding of:
 
 4. MAIN COMMIT
 
-Commit ID: [INSERT YOUR ACTUAL COMMIT ID HERE]
+Commit ID: 
 
 5. PERSONAL REFLECTION
 
