@@ -1,0 +1,61 @@
+
+START
+
+    OUTPUT "PHONE LOAN CHARGE CALCULATOR"
+
+    INPUT loan_amount
+
+    IF loan_amount is a whole number AND
+       loan_amount >= 1000 AND loan_amount <= 1000000 THEN
+
+        INPUT repayment_period
+
+        IF repayment_period = 7 THEN
+            fee_rate = 5%
+        ELSE IF repayment_period = 14 THEN
+            fee_rate = 9%
+        ELSE IF repayment_period = 30 THEN
+            fee_rate = 15%
+        ELSE
+            OUTPUT "Invalid repayment period code."
+            OUTPUT "Do not calculate or print a receipt."
+            END
+        END IF
+
+        INPUT days_late
+
+        IF days_late is a whole number AND
+           days_late >= 0 AND days_late <= 90 THEN
+
+            IF days_late = 0 THEN
+                late_fee = 0
+            ELSE IF days_late <= 7 THEN
+                late_fee = 2000
+            ELSE IF days_late <= 30 THEN
+                late_fee = 5000
+            ELSE
+                late_fee = 10000
+            END IF
+
+            loan_fee = loan_amount * fee_rate
+            total_repayment = loan_amount + loan_fee + late_fee
+
+            OUTPUT "RECEIPT"
+            OUTPUT loan_amount
+            OUTPUT repayment_period
+            OUTPUT fee_rate
+            OUTPUT days_late
+            OUTPUT late_fee
+            OUTPUT total_repayment
+
+        ELSE
+            OUTPUT "Invalid days late."
+            OUTPUT "Do not calculate or print a receipt."
+        END IF
+
+    ELSE
+        OUTPUT "Invalid loan amount."
+        OUTPUT "Do not calculate or print a receipt."
+    END IF
+
+END
